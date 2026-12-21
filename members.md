@@ -14,7 +14,6 @@ permalink: /people/
       <p class="muted">{{ f.title }}</p>
       <ul>
         <li>Office: {{ f.office }}</li>
-        <li>Phone: {{ f.phone }}</li>
         <li>Email: <a href="mailto:{{ f.email }}">{{ f.email }}</a></li>
         <li>{% for l in f.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</li>
       </ul>
