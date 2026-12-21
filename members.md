@@ -24,14 +24,25 @@ permalink: /people/
   {% endfor %}
 </section>
 
-{% assign groups = "graduate:Graduate Students,undergraduate:Undergraduate Students" | split: "," %}
+{% assign groups = "phd:Ph.D. Students,master:Master's Students,undergraduate:Undergraduate Students" | split: "," %}
 {% for g in groups %}
-{% assign key = g | split: ":" | first %}{% assign label = g | split: ":" | last %}
-{% if p[key] and p[key].size > 0 %}
+{% assign key = g | split: ":" | first %}
+{% assign label = g | split: ":" | last %}
+
+{% if key == "phd" or key == "master" %}
+  {% assign members = p.graduate[key] %}
+{% else %}
+  {% assign members = p[key] %}
+{% endif %}
+
+{% if members and members.size > 0 %}
+
+
+
 <section class="block">
   {% include section-title.html text=label %}
   <div class="people-grid">
-    {% for m in p[key] %}
+    {% for m in members %}
     <div class="person">
       {% include photo.html src=m.photo label=m.name class="person-photo" %}
       <h4>{{ m.name }}</h4>
