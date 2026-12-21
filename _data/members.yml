@@ -1,0 +1,6 @@
+# 구성원 추가: 아래 블록을 복사해서 붙여넣고 내용만 바꾸세요.
+- name: 홍길동
+  role: Professor
+  photo: /assets/images/members/placeholder.svg
+  email: someone@kangwon.ac.kr
+  interests: [LLM, Data Mining]

@@ -1,0 +1,6 @@
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>{% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}</nav>
+  </div>
+</header>

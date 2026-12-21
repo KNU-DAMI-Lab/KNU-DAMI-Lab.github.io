@@ -1,0 +1,7 @@
+<div class="member-card">
+  <img src="{{ include.m.photo | relative_url }}" alt="{{ include.m.name }}">
+  <h3>{{ include.m.name }}</h3>
+  <p class="role">{{ include.m.role }}</p>
+  {% if include.m.email %}<p><a href="mailto:{{ include.m.email }}">{{ include.m.email }}</a></p>{% endif %}
+  {% if include.m.interests %}<p class="tags">{{ include.m.interests | join: ' · ' }}</p>{% endif %}
+</div>
