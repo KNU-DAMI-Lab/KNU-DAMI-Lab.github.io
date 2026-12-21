@@ -28,4 +28,4 @@ nav:
 markdown: kramdown
 sass:
   style: compressed
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, CLAUDE.md]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, MAINTAINING.md]
