@@ -1,0 +1,26 @@
+# 갤러리. 사진은 assets/images/gallery/ 에 넣고 image에 경로를 적으세요. columns: 한 줄에 몇 장(4 또는 5)
+- year: 2026
+  columns: 4
+  items:
+    - { image: "", caption: "2026/07/02 ACL 2026 학회 참가" }
+    - { image: "", caption: "2026/07/04 ACL 2026 참가 ~ 샌디에고 빅베이붐 불꽃놀이 구경" }
+    - { image: "", caption: "2026/06/24 KCC 2026 학회 참가" }
+    - { image: "", caption: "KCC 2026 학회 참가 멋진 사진 찍어주셔서 감사합니다 교수님!" }
+    - { image: "", caption: "2026/06/19 연구실 이전" }
+- year: 2025
+  columns: 5
+  items:
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }
+    - { image: "" }

@@ -1,0 +1,38 @@
+# 구성원. 사진은 assets/images/people/ 에 넣고 photo에 경로를 적으세요 (비우면 회색 상자).
+faculty:
+  - name: Kyeongpil Kang
+    name_ko: 강경필
+    title: Assistant Professor, Department of Computer Science and Engineering, Kangwon National University
+    photo: ""
+    office: 공학6호관 502호, 1, Kangwondaehak-gil, Chuncheon-si, Gangwon-do
+    phone: "+82-33-250-6389"
+    email: rudvlf0413@kangwon.ac.kr
+    links:
+      - { label: Google Scholar, url: "#" }
+      - { label: LinkedIn, url: "#" }
+    bio: B.S. (2016) and Ph.D. (2021) in Computer Science from Korea University, advised by Prof. Jaegul Choo. Previously a machine learning researcher at SKT AI Center, Scatter Lab and Liner, working on natural language processing and large language models.
+
+graduate:
+  - name: Dayeon Jeong
+    degree: M.S. Student
+    dept: Graduate School of Data Science
+    photo: ""
+    email: ""
+    github: ""
+
+undergraduate:
+  - name: Jeonghyeon Lee
+    dept: Department of Computer Science and Engineering
+    photo: ""
+    email: ""
+    github: ""
+  - name: Jeongho Bang
+    dept: Department of Artificial Intelligence Convergence
+    photo: ""
+    email: ""
+    github: ""
+
+alumni:
+  - name: Gabeen Kim
+    role: Undergraduate Research Assistant
+    email: gabeenga020@gmail.com

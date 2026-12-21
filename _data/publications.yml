@@ -1,5 +1,137 @@
-- title: Example Paper Title
-  authors: Hong G., Kim C.
-  venue: Example Conference
-  year: 2026
-  link: ""
+# 논문 목록. type: Conference / Journal / Workshop / Domestic
+# Domestic이면 Domestic 필터, 나머지는 International 필터에 나옵니다. 교신저자는 이름 뒤에 * 를 붙이세요.
+- year: 2026
+  title: "HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias"
+  authors: Dayoen Jung, Kyeongpil Kang
+  venue: EMNLP 2026 (Findings)
+  type: Conference
+- year: 2026
+  title: Leveraging External Knowledge for Historical Document Restoration via Retrieval-Augmented Large Language Models
+  authors: Gabeen Kim, Kyeongpil Kang
+  venue: ACL 2026 (Findings)
+  type: Conference
+- year: 2026
+  title: Motion Gesture Generation Using Large Language Models under Data Sparsity
+  authors: Seonguk Kim, Hanyoung Jang, Kyeongpil Kang*, Jongmin Kim*
+  venue: Pacific Graphics 2026
+  type: Conference
+- year: 2026
+  title: "LLM-Based System for Enhanced Text-to-Braille Translation: Incorporating Contextual Awareness and Automated Verification"
+  authors: Joonsik Ahn, Dohyung Kim*, Kyeongpil Kang*
+  venue: ACM SAC 2026 (Oral)
+  type: Conference
+- year: 2026
+  title: "SafeLink: Toward Inclusive Mobile Security Through Real-Time Phishing Prevention"
+  authors: Wonyeong Choi, Jiyeong Park, Dayeon Jeong, Joonsik An, Woojoo Kim, Kyeongpil Kang*, Dayoung Lee*
+  venue: ACM SAC 2026 (Poster)
+  type: Conference
+- year: 2025
+  title: 약물 주입에 따른 대형 언어 모델의 성능 변화 분석
+  authors: 정성우, 강경필
+  venue: 한국정보과학회 (여수), 학생 포스터
+  type: Domestic
+- year: 2025
+  title: 대형 언어 모델과 검색 증강 생성 기법을 활용한 클릭 유도성 기사 제목 생성
+  authors: 이주혁, 강경필
+  venue: 한국정보과학회 (제주), 학생 포스터, 우수논문 장려상
+  type: Domestic
+- year: 2024
+  title: "See, caption, cluster: Large-scale image analysis using captioning and topic modeling"
+  authors: K. Kang, K. Jin, S. Jang, J. Choo, Y. Kim
+  venue: Expert Systems with Applications, 237, 121391
+  type: Journal
+- year: 2024
+  title: "다수결 투표의 한계를 넘어: 판정자 에이전트를 도입한 다중 에이전트 토론"
+  authors: 김가빈, 임현진, 강경필
+  venue: 한국정보과학회
+  type: Domestic
+- year: 2024
+  title: 적대적 에이전트를 통한 다중 에이전트의 토론에서의 거대 언어 모델 강건성 향상
+  authors: 임현진, 김가빈, 강경필
+  venue: 한국정보과학회
+  type: Domestic
+- year: 2022
+  title: 일상 대화 챗봇의 동향과 과제
+  authors: 강경필
+  venue: 정보과학회지, 40(12), 39-45
+  type: Domestic
+- year: 2021
+  title: Restoring and Mining the Records of the Joseon Dynasty via Neural Language Modeling and Machine Translation
+  authors: K. Kang, K. Jin, S. Yang, S. Jang, J. Choo, Y. Kim
+  venue: NAACL-HLT 2021
+  type: Conference
+- year: 2021
+  title: 한국어 악성 댓글 탐지 시스템 성능 향상을 위한 HLI-BERT 모델 제안
+  authors: 강연오, 진교훈, 강경필, 김영빈
+  venue: 한국정보과학회 학술발표논문집
+  type: Domestic
+- year: 2021
+  title: 집중 메커니즘과 토픽 모델링 기법을 통해 순차적 및 전역 선호 정보를 이용하는 추천 시스템
+  authors: 강경필, 주재걸
+  venue: 정보과학회지, 39(3), 42-47
+  type: Domestic
+- year: 2020
+  title: Korean historical documents analysis with improved dynamic word embedding
+  authors: K. Jin, J. Wi, K. Kang, Y. Kim
+  venue: Applied Sciences, 10(21), 7939
+  type: Journal
+- year: 2020
+  title: "Whose opinion matters? Analyzing relationships between bitcoin prices and user groups in online community"
+  authors: K. Kang, J. Choo, Y. Kim
+  venue: Social Science Computer Review, 38(6), 686-702
+  type: Journal
+- year: 2020
+  title: "북한 뉴스 담론에 대한 미디어 의제설정효과 연구: 빅데이터 토픽모델링과 워드임베딩 분석을 중심으로"
+  authors: 김가영, 강경필, 손민지, 이정아, 홍신범, 김성태
+  venue: 평화연구, 28(1), 287-332
+  type: Domestic
+- year: 2019
+  title: Recommender system using sequential and global preference via attention mechanism and topic modeling
+  authors: K. Kang, J. Park, W. Kim, H. Choe, J. Choo
+  venue: CIKM 2019
+  type: Conference
+- year: 2019
+  title: "학습 지원 도구로서의 서술형 평가 그리고 인공지능의 활용: WA3I 프로젝트 사례"
+  authors: 하민수, 이경건, 신세인, 이준기, 최성철, 주재걸, ... 박지선
+  venue: 현장과학교육, 13(3), 271-282
+  type: Domestic
+- year: 2019
+  title: 통계적 구문분석과 Attention 기반 심층 신경망을 통한 조선왕조실록 기계번역
+  authors: 진교훈, 강경필, 조윤성, 주재걸, 김영빈
+  venue: 한국정보과학회 학술발표논문집
+  type: Domestic
+- year: 2019
+  title: 텍스트 마이닝을 활용한 조선 왕위 교체 전후시대 상황 분석
+  authors: 조윤성, 강경필, 진교훈, 김영빈
+  venue: 한국정보과학회 학술발표논문집
+  type: Domestic
+- year: 2018
+  title: Short-text topic modeling via non-negative matrix factorization enriched with local word-context correlations
+  authors: T. Shi, K. Kang, J. Choo, C. K. Reddy
+  venue: WWW 2018
+  type: Conference
+- year: 2017
+  title: Predicting the Currency Market in Online Gaming via Lexicon-Based Analysis on Its Online Forum
+  authors: Y. B. Kim, K. Kang, J. Choo, S. J. Kang, T. Kim, J. Im, ... C. H. Kim
+  venue: Complexity, 2017
+  type: Journal
+- year: 2016
+  title: "TopicLens: Efficient multi-level visual topic exploration of large-scale document collections"
+  authors: M. Kim, K. Kang, D. Park, J. Choo, N. Elmqvist
+  venue: IEEE TVCG, 23(1), 151-160
+  type: Journal
+- year: 2016
+  title: "Re-VACNN: Steering convolutional neural network via real-time visual analytics"
+  authors: S. Chung, C. Park, S. Suh, K. Kang, J. Choo, B. C. Kwon
+  venue: NIPS 2016 Workshop on Future of Interactive Learning Machines
+  type: Workshop
+- year: 2016
+  title: "ReVACNN: Real-time visual analytics for convolutional neural network"
+  authors: S. Chung, S. Suh, C. Park, K. Kang, J. Choo, B. C. Kwon
+  venue: KDD 2016 Workshop on Interactive Data Exploration and Analytics (IDEA)
+  type: Workshop
+- year: 2016
+  title: Predicting Movie Evaluation using Deep LSTM
+  authors: K. Kang, J. Choo
+  venue: 한국정보처리학회 학술대회
+  type: Domestic

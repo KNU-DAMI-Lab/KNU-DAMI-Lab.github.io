@@ -1,1 +1,12 @@
-<footer class="site-footer"><div class="container">© {{ 'now' | date: '%Y' }} {{ site.description }}</div></footer>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>DAMI Lab</strong>
+      <p>{{ site.footer_org }}</p>
+    </div>
+    <div class="footer-right">
+      <p>{{ site.footer_rooms }}</p>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+  </div>
+</footer>

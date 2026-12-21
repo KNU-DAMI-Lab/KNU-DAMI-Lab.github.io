@@ -1,6 +1,15 @@
 <header class="site-header">
-  <div class="container nav">
-    <a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <nav>{% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}</nav>
+  <div class="header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      {% if site.logo != "" %}<img class="logo" src="{{ site.logo | relative_url }}" alt="DAMI Lab logo">{% else %}<span class="logo logo-ph">Logo</span>{% endif %}
+      <span class="brand-name">{{ site.title }}</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="메뉴">
+    <label for="nav-toggle" class="nav-burger"><span></span><span></span><span></span></label>
+    <nav class="nav">
+      {% for item in site.nav %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
   </div>
 </header>

@@ -1,2 +1,26 @@
-- date: 2026-12-21
-  text: 연구실 홈페이지를 새로 열었습니다.
+# 공지사항 (Home의 Announcement). 최신 글을 맨 위에 추가하세요. 제목 기울임은 *별표*로 감쌉니다.
+- date: 2026/08
+  text: "*HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias* (Dayoen Jung, Kyeongpil Kang) 논문이 EMNLP 2026 Findings에 채택되었습니다!"
+- date: 2026/08
+  text: "*Motion Gesture Generation Using Large Language Models under Data Sparsity* 논문이 Pacific Graphics 2026에 채택되었습니다!"
+- date: 2026/04
+  text: "*Leveraging External Knowledge for Historical Document Restoration via Retrieval-Augmented Large Language Models* (Gabeen Kim, Kyeongpil Kang) 논문이 ACL 2026 Findings에 채택되었습니다!"
+- date: 2025/12
+  text: "정성우 학생이 한국정보과학회(여수)에서 「약물 주입에 따른 대형 언어 모델의 성능 변화 분석」을 포스터로 발표했습니다."
+- date: 2025/11
+  text: "*SafeLink: Toward Inclusive Mobile Security Through Real-Time Phishing Prevention* 논문이 ACM SAC 2026 포스터로 채택되었습니다."
+- date: 2025/11
+  text: "*LLM-Based System for Enhanced Text-to-Braille Translation* 논문이 ACM SAC 2026 구두 발표로 채택되고 ACM Showcase on Kudos에 선정되었습니다!"
+- date: 2025/07
+  text: "이주혁 학생이 한국정보과학회(제주)에서 「대형 언어 모델과 검색 증강 생성 기법을 활용한 클릭 유도성 기사 제목 생성」으로 우수논문 장려상을 받았습니다."
+  gap_after: true
+- date: 2025/03
+  text: "Google Cloud Research Credit Program에 선정되었습니다."
+- date: 2025/02
+  text: "한국연구재단 우수신진 연구 과제(2025.03~2028.02)에 선정되었습니다!"
+- date: 2024/12
+  text: "슈퍼컴퓨터 초고성능컴퓨팅 기반 R&D 혁신지원 프로그램에 선정되었습니다!"
+- date: 2024/12
+  text: "임현진, 김가빈 학생이 한국소프트웨어종합학술대회(여수)에서 포스터 2편을 발표했습니다."
+- date: 2024/09
+  text: "강원대학교 컴퓨터공학과 데이터분석 및 기계지능 연구실(DAMI Lab)이 신설되었습니다."

@@ -1,9 +1,14 @@
-// 피그마 Variables/Styles 값을 여기로 옮깁니다 (지금은 임시값)
+// 피그마 디자인에서 뽑은 색·폰트·간격. 여기만 바꾸면 사이트 전체에 반영됩니다.
 :root {
-  --color-primary: #5b3cc4;
-  --color-text: #1a1a1a;
-  --color-muted: #666;
-  --color-bg: #ffffff;
-  --font-body: "Pretendard", system-ui, sans-serif;
-  --container: 1080px;
+  --c-text: #1a1a1a;
+  --c-muted: #555b61;
+  --c-accent: #235e78;      // 링크·버튼·활성 메뉴 밑줄
+  --c-line: #9aa0a6;        // 섹션 제목 아래 줄
+  --c-border: #e3e7eb;      // 카드·헤더 테두리
+  --c-ph: #edf1f4;          // 사진 자리 회색 상자, 태그 배경
+  --c-hero: #36454f;
+  --c-footer: #141414;
+  --font: "Inter", "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  --container: 1132px;
+  --header-w: 1180px;
 }
