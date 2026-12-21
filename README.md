@@ -2,7 +2,7 @@
 
 https://knu-dami-lab.github.io
 
-## 내용 수정하기 (HTML 몰라도 됨)
+## 내용 수정하기 
 | 바꿀 것 | 파일 |
 |---|---|
 | 공지사항 (Home) | `_data/news.yml` |
