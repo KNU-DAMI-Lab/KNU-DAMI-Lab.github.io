@@ -12,6 +12,12 @@ faculty:
     bio: B.S. (2016) and Ph.D. (2021) in Computer Science from Korea University, advised by Prof. Jaegul Choo. Previously a machine learning researcher at SKT AI Center, Scatter Lab and Liner, working on natural language processing and large language models.
 
 graduate:
+  - name: Geonwoo Choi
+    degree: PH.D. Student
+    dept: Department of Medical Bigdata Convergence
+    photo: ""
+    email: ""
+    github: ""
   - name: Dayeon Jeong
     degree: M.S. Student
     dept: Graduate School of Data Science
